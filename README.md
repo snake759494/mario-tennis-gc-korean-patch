@@ -8,13 +8,13 @@ GameCube 일본판 **마리오 테니스 GC(マリオテニスGC, GOMJ01)**용 �
 - **설명 이미지:** 스페셜 게임 규칙 설명 21장, 조작 방법 3장, 키노피오 말풍선 2장의 일본어를 지우고 한국어로 다시 그렸습니다.
 - **로고:** 타이틀 로고는 원본(가타카나 포함)을 그대로 두고, 아래 빈 공간에 작은 한국어 부제 "마리오 테니스 GC"를 넣었습니다.
 
-현재 배포판은 **v1.0 (2026-12-10)**입니다.
+현재 배포판은 **v1.1 (2026-12-11)**입니다.
 
 [패치 다운로드](https://github.com/snake759494/mario-tennis-gc-korean-patch/releases/latest) · [기술 설명](docs/TECHNICAL.md) · [재빌드](docs/BUILD.md) · [변경 기록](CHANGELOG.md) · [권리 안내](RIGHTS.md)
 
 ![타이틀 화면](docs/images/01_title.png)
 
-릴리즈에 첨부한 파일은 한글패치 **MarioTennisGC_KR_v1.0.xdelta** 하나입니다.
+릴리즈에 첨부한 파일은 한글패치 **MarioTennisGC_KR_v1.1.xdelta** 하나입니다.
 
 저장소에는 제작 소스와 한국어 번역만 공개합니다. 다음 파일은 넣지 않았습니다.
 - 원본 디스크 이미지와 패치를 적용한 디스크 이미지
@@ -38,12 +38,12 @@ GitHub가 자동으로 만드는 Source code ZIP/TAR는 저장소 소스를 압�
 | 원본 형식 | 수정되지 않은 일본판 GameCube 디스크 ISO (1,459,978,240 바이트) |
 | **원본 ISO MD5** | `60a52be1d4d5fadc3838d73d6de200f5` |
 | (참고) RVZ로 받은 경우 RVZ MD5 | `e817191ae0b84cf78b5e629f227125be` |
-| xdelta 파일 크기 | 4,474,781 바이트 |
-| xdelta SHA-256 | `7c8205f6b45f54beda35e54583b5e4619f74e7497a530647ef5ff36925ed4304` |
+| xdelta 파일 크기 | 4,470,511 바이트 |
+| xdelta SHA-256 | `294c3e59db49abc4eb7c4ad5acf416179884fb164f9fef44e01b26c6c0b05a38` |
 | 적용 결과 ISO 크기 | 1,459,978,240 바이트 |
-| 적용 결과 ISO MD5 | `c48452f78503bacf4aaab0f8656b0cd1` |
-| 적용 결과 ISO SHA-1 | `39c5cc0b28aed03ce35d21df4c72c8765532e4bf` |
-| 적용 결과 ISO SHA-256 | `c2ca9661566a13a030f0252055adefd9a67662950aad555a421a92290c53cc36` |
+| 적용 결과 ISO MD5 | `14aa2cd18e4db147b112eda5b65fbd48` |
+| 적용 결과 ISO SHA-1 | `39d8fc918709e4f73edf0239202d5606d42de437` |
+| 적용 결과 ISO SHA-256 | `a54a5efdfb6923eff26542a114292a7cb465217cd1b860d60ba3c93dec00386f` |
 
 원본 게임 파일은 사용자가 직접 준비해야 합니다.
 
@@ -70,7 +70,7 @@ Get-FileHash -Algorithm MD5 -LiteralPath '.\Mario Tennis GC (Japan) (Rev 1).iso'
 
 ### 3. xdelta UI로 적용
 
-1. 릴리즈에서 `MarioTennisGC_KR_v1.0.xdelta`를 받습니다.
+1. 릴리즈에서 `MarioTennisGC_KR_v1.1.xdelta`를 받습니다.
 2. xdelta3 패치를 지원하는 도구에서 **Apply Patch** 기능을 엽니다.
 3. **Patch**에는 xdelta 파일을, **Source File**에는 해시가 일치하는 원본 `.iso`를 선택합니다.
 4. **Output File**에는 새 파일 이름을 지정합니다(예: `Mario Tennis GC (Japan) (Rev 1) (Korean).iso`).
@@ -80,7 +80,7 @@ xdelta는 호환성을 위해 압축 없이 만들었습니다. xdelta 자체는
 ### 명령줄로 적용
 
 ```powershell
-.\xdelta3.exe -d -s '.\Mario Tennis GC (Japan) (Rev 1).iso' '.\MarioTennisGC_KR_v1.0.xdelta' '.\Mario Tennis GC (Japan) (Rev 1) (Korean).iso'
+.\xdelta3.exe -d -s '.\Mario Tennis GC (Japan) (Rev 1).iso' '.\MarioTennisGC_KR_v1.1.xdelta' '.\Mario Tennis GC (Japan) (Rev 1) (Korean).iso'
 ```
 
 ### 4. 게임 실행

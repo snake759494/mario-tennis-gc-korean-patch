@@ -10,4 +10,4 @@
    - `python labels.py apply` (규칙·조작·말풍선)
    - `python texko.py build` (CMPR/RGB5A3 재인코딩 + LZ02 재압축 → `work/build/files`)
 5. ISO: `python build_iso.py ../../work/orig.iso "<결과 ISO>" --fresh`
-6. xdelta: `xdelta3 -e -0 -f -s work/orig.iso "<결과 ISO>" MarioTennisGC_KR_v1.0.xdelta`
+6. xdelta: `xdelta3 -e -0 -f -s work/orig.iso "<결과 ISO>" MarioTennisGC_KR_v1.1.xdelta`

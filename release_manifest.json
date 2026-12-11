@@ -1,16 +1,16 @@
 {
- "version": "v1.0",
- "date": "2026-12-10",
+ "version": "v1.1",
+ "date": "2026-12-11",
  "game": "Mario Tennis GC (Japan) (Rev 1) / GOMJ01 / GameCube (ISO)",
- "asset": "MarioTennisGC_KR_v1.0.xdelta",
- "asset_size": 4474781,
- "asset_sha256": "7c8205f6b45f54beda35e54583b5e4619f74e7497a530647ef5ff36925ed4304",
+ "asset": "MarioTennisGC_KR_v1.1.xdelta",
+ "asset_size": 4470511,
+ "asset_sha256": "294c3e59db49abc4eb7c4ad5acf416179884fb164f9fef44e01b26c6c0b05a38",
  "xdelta_options": "xdelta3 -e -0 (no compression)",
  "source_iso_size": 1459978240,
  "source_iso_md5": "60a52be1d4d5fadc3838d73d6de200f5",
  "source_rvz_md5": "e817191ae0b84cf78b5e629f227125be",
  "output_iso_size": 1459978240,
- "output_iso_md5": "c48452f78503bacf4aaab0f8656b0cd1",
- "output_iso_sha1": "39c5cc0b28aed03ce35d21df4c72c8765532e4bf",
- "output_iso_sha256": "c2ca9661566a13a030f0252055adefd9a67662950aad555a421a92290c53cc36"
+ "output_iso_md5": "14aa2cd18e4db147b112eda5b65fbd48",
+ "output_iso_sha1": "39d8fc918709e4f73edf0239202d5606d42de437",
+ "output_iso_sha256": "a54a5efdfb6923eff26542a114292a7cb465217cd1b860d60ba3c93dec00386f"
 }

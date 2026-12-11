@@ -98,7 +98,11 @@ def render_line(text, wmask, st, px_h):
     return out.crop(bb), ss
 
 
+LEFT = set(range(735, 739)) | set(range(795, 804)) | set(range(2927, 2936)) | set(range(2988, 2996)) | set(range(3001, 3006))
+
+
 def render(idx, text, a):
+    left_hint = idx in LEFT or ':' in text
     st = measure(a)
     H, Wd = a.shape[:2]
     x0, y0, x1, y1 = st['bb']
@@ -112,7 +116,10 @@ def render(idx, text, a):
     img = img.resize((nw, nh), Image.LANCZOS if ss > 1 else Image.NEAREST)
     # alignment
     cx_tex = Wd / 2; cx_bb = (x0 + x1) / 2
-    if x0 <= max(3, Wd * 0.05):
+    edge = max(3, Wd * 0.05)
+    if x0 <= edge and x1 >= Wd - edge and not left_hint:
+        nx = int(round(cx_tex - nw / 2))  # 원본이 폭을 꽉 채움 → 가운데
+    elif x0 <= edge:
         nx = x0
     elif abs(cx_bb - cx_tex) < Wd * 0.06:
         nx = int(round(cx_tex - nw / 2))
